@@ -1,5 +1,7 @@
 # Supplier Mind
 
+**Walkthrough video (53 s):** https://youtu.be/24pzW4lK5FU
+
 Two Minds that decide whether a supplier invoice gets paid, buying every fact through
 Telegraph with one Anjoman API key.
 
